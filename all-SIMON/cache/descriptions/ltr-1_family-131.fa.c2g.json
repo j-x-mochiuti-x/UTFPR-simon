@@ -1,0 +1,19 @@
+{
+  "coverage": "12",
+  "continuity": "high",
+  "terminal_regions": "consistent",
+  "dotplot": "linear",
+  "consensus_name_label": "ltr-1_family-131_Unclassified",
+  "protein_domains": "",
+  "protein_hit_family_labels": [],
+  "truncation_signs": "no truncations detected",
+  "chimerism_signs": "no chimerism detected, all hits and consensus label agree on ltr-1_family-131_Unclassified",
+  "artefacts_and_noise": "",
+  "overall_quality": "good",
+  "confidence": 0.9,
+  "signals": [
+    "consensus structure"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

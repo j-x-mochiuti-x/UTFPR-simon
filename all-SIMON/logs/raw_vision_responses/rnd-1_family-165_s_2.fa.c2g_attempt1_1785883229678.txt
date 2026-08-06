@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "no clear signs of truncation or chimerism in terminal regions",
+  "dotplot": "diagonal line with some off-diagonal noise, suggesting possible sequence similarity but not strong evidence for chimerism",
+  "consensus_name_label": "rnd-1_family-165_s_2_RC/Helitron",
+  "protein_domains": "3_DM_pol LINE/I-Jockey hATx-8_HMa_tp TIR/hATm Copia-124_AA LTR/Copia",
+  "protein_hit_family_labels": ["LINE/I-Jockey", "TIR/hATm", "LTR/Copia"],
+  "truncation_signs": "no clear signs of truncation in the consensus sequence",
+  "chimerism_signs": "consensus labeled as Helitron but hits include LINE and TIR domains -> mismatch",
+  "artefacts_and_noise": "some off-diagonal dotplot noise, possibly indicating tandem repeats or other artifacts",
+  "overall_quality": "good quality with clear signals from the consensus sequence and protein hits",
+  "confidence": 0.8,
+  "signals": ["consensus", "protein_domain_hits"],
+  "pages_analyzed": 4,
+  "total_pages": 4
+}
+```

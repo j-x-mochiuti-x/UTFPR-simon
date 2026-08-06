@@ -1,0 +1,23 @@
+{
+  "coverage": "spikes",
+  "continuity": "discontinuous",
+  "terminal_regions": "no clear",
+  "dotplot": "diagonal",
+  "consensus_name_label": "ltr-1_family-4-LTR/Copia",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": [
+    "LTR/Copia",
+    "LTR/Gypsy"
+  ],
+  "truncation_signs": "no clear",
+  "chimerism_signs": "protein hits include LTR/Gypsy -> mismatch with consensus label LTR/Copia",
+  "artefacts_and_noise": "diagonal dotplot noise",
+  "overall_quality": "low quality",
+  "confidence": 0.5,
+  "signals": [
+    "LTR/Copia",
+    "LTR/Gypsy"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

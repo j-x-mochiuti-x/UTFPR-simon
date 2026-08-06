@@ -1,0 +1,23 @@
+{
+  "coverage": "variable",
+  "continuity": "intermittent",
+  "terminal_regions": "uncertain",
+  "dotplot": "diagonal lines, no off-diagonal noise",
+  "consensus_name_label": "rnd-1_family-6_Unclassified",
+  "protein_domains": "LTR/Gypsy, TIR/P",
+  "protein_hit_family_labels": [
+    "LTR/Gypsy",
+    "TIR/P"
+  ],
+  "truncation_signs": "uncertain",
+  "chimerism_signs": "consensus labeled LTR/Gypsy but hits include TIR/P -> mismatch",
+  "artefacts_and_noise": "no tandem repeat grids, coverage spikes or complete lack of TE signals",
+  "overall_quality": "moderate",
+  "confidence": 0.7,
+  "signals": [
+    "LTR/Gypsy",
+    "TIR/P"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

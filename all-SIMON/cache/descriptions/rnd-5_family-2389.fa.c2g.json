@@ -1,0 +1,25 @@
+{
+  "coverage": "spikes",
+  "continuity": "discontinuous",
+  "terminal_regions": "uncertain",
+  "dotplot": "diagonal",
+  "consensus_name_label": "rnd-5_family-2389_Unclassified",
+  "protein_domains": "LTR/Gypsy, TIR/P",
+  "protein_hit_family_labels": [
+    "Gypsy-155_AA_pol LTR/Gypsy",
+    "Gypsy5_pol LTR/Gypsy",
+    "QUASIMODO_pol LTR/Gypsy",
+    "Gypsy20_Dya_env LTR/Gypsy"
+  ],
+  "truncation_signs": "uncertain",
+  "chimerism_signs": "consensus labeled TIR/P but all hits are LTR/Gypsy -> mismatch",
+  "artefacts_and_noise": "diagonal noise",
+  "overall_quality": "low",
+  "confidence": 0.5,
+  "signals": [
+    "LTR/Gypsy",
+    "TIR/P"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

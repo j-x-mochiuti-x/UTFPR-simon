@@ -1,0 +1,37 @@
+======================================================================
+AVALIAÇÃO — modelo: results_gemma3-12b
+Itens avaliados: 31
+======================================================================
+
+Distribuição real (gabarito):
+gold_label
+KEEP      25
+REMOVE     3
+TRIM       3
+
+Matriz de confusão (linhas=real, colunas=previsto):
+             pred_KEEP  pred_REMOVE  pred_TRIM
+real_KEEP           19            0          6
+real_REMOVE          0            0          3
+real_TRIM            1            0          2
+
+Relatório por classe (precision / recall / f1-score / support):
+              precision    recall  f1-score   support
+
+        KEEP       0.95      0.76      0.84        25
+      REMOVE       0.00      0.00      0.00         3
+        TRIM       0.18      0.67      0.29         3
+
+    accuracy                           0.68        31
+   macro avg       0.38      0.48      0.38        31
+weighted avg       0.78      0.68      0.71        31
+
+Resumo:
+  F1 macro:        0.377
+  F1 weighted:      0.709
+  Precision macro: 0.377
+  Recall macro:    0.476
+  Acurácia:        0.677
+
+ATENÇÃO: classes com poucas amostras no gabarito (TRIM=3, REMOVE=3). F1 dessas classes tem alta variância e não deve ser interpretado como estimativa estável.
+======================================================================

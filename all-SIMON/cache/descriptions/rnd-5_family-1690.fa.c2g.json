@@ -1,0 +1,21 @@
+{
+  "coverage": "variable",
+  "continuity": "moderate",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal with noise",
+  "consensus_name_label": "rnd-5_family-1690-TIR/TcMar-Tc1",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": [
+    "TcMar-Tc1"
+  ],
+  "truncation_signs": "no visible truncations",
+  "chimerism_signs": "consensus labeled TcMar-Tc1 but all hits are TcMar-Tc1 -> no mismatch",
+  "artefacts_and_noise": "diagonal dotplot noise, coverage spikes",
+  "overall_quality": "moderate",
+  "confidence": 0.7,
+  "signals": [
+    "TE consensus structure and protein hits"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

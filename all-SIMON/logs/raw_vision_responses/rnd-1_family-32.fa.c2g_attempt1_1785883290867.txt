@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "spikes",
+  "continuity": "discontinuous",
+  "terminal_regions": "uncertain",
+  "dotplot": "diagonal lines, no off-diagonal noise",
+  "consensus_name_label": "rnd-1_family-32-LINE/I-Jockey",
+  "protein_domains": "LTR/Copia",
+  "protein_hit_family_labels": ["LTR/Copia"],
+  "truncation_signs": "uncertain",
+  "chimerism_signs": "no mismatch, consensus labeled LINE/I-Jockey but all hits are LTR/Copia -> mismatch",
+  "artefacts_and_noise": "coverage spikes",
+  "overall_quality": "low quality",
+  "confidence": 0.5,
+  "signals": ["LTR/Copia"],
+  "pages_analyzed": 1,
+  "total_pages": 4
+}
+```

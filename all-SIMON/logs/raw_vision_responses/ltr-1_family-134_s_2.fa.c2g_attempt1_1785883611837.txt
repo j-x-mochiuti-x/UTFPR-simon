@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "12 bp",
+  "continuity": "highly continuous",
+  "terminal_regions": "consistent across TE consensus",
+  "dotplot": "linear with no off-diagonal noise or tandem repeat grids",
+  "consensus_name_label": "ltr-1_family-134_s_2-LTR/Copia",
+  "protein_domains": "Tad1-6_PGr_gag LINE/Tad1, Copia-10_LH LTR/Copia",
+  "protein_hit_family_labels": ["Tad1-6_PGr_gag LINE/Tad1", "Copia-10_LH LTR/Copia"],
+  "truncation_signs": "no visible truncations",
+  "chimerism_signs": "consensus labeled ltr-1_family-134_s_2-LTR/Copia but hits are Tad1-6_PGr_gag LINE/Tad1 and Copia-10_LH LTR/Copia -> mismatch",
+  "artefacts_and_noise": "none detected",
+  "overall_quality": "high quality",
+  "confidence": 0.95,
+  "signals": ["protein domain hits"],
+  "pages_analyzed": 4,
+  "total_pages": 4
+}
+```

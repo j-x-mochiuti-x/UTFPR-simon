@@ -1,0 +1,21 @@
+{
+  "coverage": "stepped",
+  "continuity": "highly continuous",
+  "terminal_regions": "no clear truncation signs at ends",
+  "dotplot": "diagonal line with some off-diagonal noise",
+  "consensus_name_label": "ltr-1_family-17-LTR/Gypsy",
+  "protein_domains": "LTR/Gypsy",
+  "protein_hit_family_labels": [
+    "LTR/Gypsy"
+  ],
+  "truncation_signs": "no clear truncation signs at ends",
+  "chimerism_signs": "all hits and consensus label agree on LTR/Gypsy -> no mismatch",
+  "artefacts_and_noise": "some off-diagonal dotplot noise present",
+  "overall_quality": "good quality",
+  "confidence": 0.9,
+  "signals": [
+    "LTR/Gypsy"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

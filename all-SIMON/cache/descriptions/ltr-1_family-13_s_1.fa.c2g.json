@@ -1,0 +1,23 @@
+{
+  "coverage": "20",
+  "continuity": "high",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal",
+  "consensus_name_label": "ltr-1_family-13_s_1-LTR/Pao",
+  "protein_domains": "",
+  "protein_hit_family_labels": [
+    "Kiri-1_DRh_pol LINE/L2",
+    "DIVER_pol LTR/Pao"
+  ],
+  "truncation_signs": "none",
+  "chimerism_signs": "consensus labeled LTR/Pao but hits include DRh_pol -> mismatch",
+  "artefacts_and_noise": "",
+  "overall_quality": "good",
+  "confidence": 0.9,
+  "signals": [
+    "LTR/Pao",
+    "DRh_pol"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

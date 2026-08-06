@@ -1,0 +1,32 @@
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal with some off-diagonal noise",
+  "consensus_name_label": "ltr-1_family-126-LTR/Gypsy",
+  "protein_domains": "LTR/Gypsy, TIR/P, HMM_pol, DOC_pol, L1-1A_VC_gag, ACCORD_pol, ZAM_pol, hAT-12_CPB, Jockey-1_DAN_gag, Jockey-4_HMM_pol, Jockey-5_DTA_gag",
+  "protein_hit_family_labels": [
+    "LTR/Gypsy",
+    "TIR/P",
+    "HMM_pol",
+    "DOC_pol",
+    "L1-1A_VC_gag",
+    "ACCORD_pol",
+    "ZAM_pol",
+    "hAT-12_CPB",
+    "Jockey-1_DAN_gag",
+    "Jockey-4_HMM_pol",
+    "Jockey-5_DTA_gag"
+  ],
+  "truncation_signs": "no clear truncations",
+  "chimerism_signs": "consensus labeled LTR/Gypsy but some hits are TIR/P -> mismatch",
+  "artefacts_and_noise": "some off-diagonal dotplot noise, coverage spikes",
+  "overall_quality": "good",
+  "confidence": 0.8,
+  "signals": [
+    "LTR/Gypsy",
+    "TIR/P"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "no clear truncation signs, but some regions have lower coverage",
+  "dotplot": "diagonal lines indicating high similarity across the consensus sequence",
+  "consensus_name_label": "rnd-1_family-17_RC/Helitron",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": ["LTR/Copia"],
+  "truncation_signs": "no clear truncation signs detected",
+  "chimerism_signs": "consensus labeled Helitron but all hits are LTR/Copia -> mismatch",
+  "artefacts_and_noise": "diagonal dotplot lines suggest high similarity, no noise or tandem repeats visible",
+  "overall_quality": "good quality",
+  "confidence": 0.8,
+  "signals": ["LTR/Copia"],
+  "pages_analyzed": 1,
+  "total_pages": 4
+}
+```

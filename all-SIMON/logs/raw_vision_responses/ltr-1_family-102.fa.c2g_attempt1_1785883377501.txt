@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "variable",
+  "continuity": "moderate",
+  "terminal_regions": "uncertain",
+  "dotplot": "diagonal",
+  "consensus_name_label": "ltr-1_family-102-LTR/Gypsy",
+  "protein_domains": "L1-Tx1, LTR/ERV4",
+  "protein_hit_family_labels": ["L1-4_CQ_pol LINE/L1-Tx1", "SFV1-14_Crp_env LTR/ERV4"],
+  "truncation_signs": "uncertain",
+  "chimerism_signs": "consensus labeled LTR/Gypsy but hits include L1-Tx1 and LTR/ERV4 -> mismatch",
+  "artefacts_and_noise": "diagonal noise",
+  "overall_quality": "moderate",
+  "confidence": 0.7,
+  "signals": ["LTR/Gypsy"],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}
+```

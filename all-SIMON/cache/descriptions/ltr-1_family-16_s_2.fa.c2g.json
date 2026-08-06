@@ -1,0 +1,21 @@
+{
+  "coverage": "steep decline after initial peak, then plateau",
+  "continuity": "high continuity throughout",
+  "terminal_regions": "consistent across all regions",
+  "dotplot": "diagonal line with slight noise off-diagonal",
+  "consensus_name_label": "ltr-1_family-16_s_2-LTR/Gypsy",
+  "protein_domains": "LTR/Gypsy",
+  "protein_hit_family_labels": [
+    "LTR/Gypsy"
+  ],
+  "truncation_signs": "no visible truncations",
+  "chimerism_signs": "all hits and consensus label agree on LTR/Gypsy -> no mismatch",
+  "artefacts_and_noise": "diagonal line with slight noise off-diagonal, no other artefacts",
+  "overall_quality": "high quality",
+  "confidence": 0.95,
+  "signals": [
+    "LTR/Gypsy"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal with some off-diagonal noise",
+  "consensus_name_label": "rnd-1_family-176-TIR/TcMar-Tc1",
+  "protein_domains": "LTR/Copia, TIR/P",
+  "protein_hit_family_labels": ["LTR/Copia", "TIR/P"],
+  "truncation_signs": "none visible",
+  "chimerism_signs": "consensus labeled TIR/P but all hits are LTR/Copia -> mismatch",
+  "artefacts_and_noise": "off-diagonal dotplot noise present",
+  "overall_quality": "good",
+  "confidence": 0.9,
+  "signals": ["LTR/Copia", "TIR/P"],
+  "pages_analyzed": 4,
+  "total_pages": 4
+}
+```

@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "no clear truncation signs, but some regions show higher divergence",
+  "dotplot": "diagonal line with some off-diagonal noise",
+  "consensus_name_label": "ltr-1_family-5_s_1-LTR/Gypsy",
+  "protein_domains": "LTR/Gypsy",
+  "protein_hit_family_labels": ["LTR/Gypsy"],
+  "truncation_signs": "no clear truncation signs, but some regions show higher divergence",
+  "chimerism_signs": "all hits and consensus label agree on LTR/Gypsy -> no mismatch",
+  "artefacts_and_noise": "diagonal line with some off-diagonal noise",
+  "overall_quality": "good",
+  "confidence": 0.9,
+  "signals": ["LTR/Gypsy"],
+  "pages_analyzed": 1,
+  "total_pages": 4
+}
+```

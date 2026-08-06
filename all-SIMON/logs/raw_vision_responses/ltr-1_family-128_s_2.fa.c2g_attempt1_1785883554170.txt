@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "variable",
+  "continuity": "intermittent",
+  "terminal_regions": "uncertain",
+  "dotplot": "diagonal",
+  "consensus_name_label": "ltr-1_family-128_s_2-LTR/Pao",
+  "protein_domains": "LTR/Gypsy, TIR/hAT-Tip100, LINE/RTE-Bov, LTR/Copia, LTR/Pao",
+  "protein_hit_family_labels": ["LTR/Gypsy", "TIR/hAT-Tip100", "LINE/RTE-Bov", "LTR/Copia", "LTR/Pao"],
+  "truncation_signs": "uncertain",
+  "chimerism_signs": "consensus labeled LTR/Pao but some hits are LTR/Copia -> mismatch",
+  "artefacts_and_noise": "diagonal",
+  "overall_quality": "moderate",
+  "confidence": 0.7,
+  "signals": ["LTR/Gypsy", "TIR/hAT-Tip100", "LINE/RTE-Bov"],
+  "pages_analyzed": 4,
+  "total_pages": 4
+}
+```

@@ -1,0 +1,32 @@
+TE_id,Decision,Confidence,Reasoning
+ltr-1_family-102.fa.c2g,TRIM,0.75,"Variable coverage and divergence patterns (fragmentation, terminal region issues) suggest potential truncation/noise. Protein domains indicate TE presence; therefore trimming is preferred over removal."
+ltr-1_family-109_s_1.fa.c2g,KEEP,0.78,Variable coverage and divergence are present but generally continuous structure with protein domain signals suggests functional TE elements.
+ltr-1_family-109_s_2.fa.c2g,KEEP,0.90,Generally good coverage & protein domains indicate intact TEs. Some divergence/terminal region variations are expected; no strong signs of chimerism or pervasive noise.
+ltr-1_family-111.fa.c2g,KEEP,0.85,"High coverage, clear terminal regions, diagonal dotplot, and protein domain hits suggest an intact TE. Possible slight truncation near the right end."
+ltr-1_family-112_s_1.fa.c2g,KEEP,0.85,"High coverage, recognizable protein domains (Gypsy), and a clear consensus sequence suggest an intact functional TE. Divergence at terminal regions is expected with age."
+ltr-1_family-112_s_2.fa.c2g,TRIM,0.80,"Variable coverage, divergence in terminal regions & dotplot deviations suggest potential truncation/fragmentation across multiple elements. Useful structural information likely remains."
+ltr-1_family-11_s_1.fa.c2g,KEEP,0.88,"High coverage & protein domains (TIR, gag-pol) suggest intact functionality. Dotplot similarity supports consensus sequence integrity despite some divergence."
+ltr-1_family-11_s_2.fa.c2g,KEEP,0.85,Recognizable protein domains & generally continuous sequence indicate functionality despite some coverage fluctuations and terminal region divergence.
+ltr-1_family-12.fa.c2g,KEEP,0.85,"Intact LTRs, strong diagonal dotplot, multiple protein domain hits (TIR-hat, MAV, polLTR) suggest a functional TE."
+ltr-1_family-124.fa.c2g,TRIM,0.78,Moderate coverage & divergence peaks suggest some intact regions but potential truncation is indicated by a shorter diagonal in the dotplot.
+ltr-1_family-126.fa.c2g,KEEP,0.88,Multiple protein domains & generally high coverage suggest functionality despite some divergence/truncation signs. Diagonal dotplot patterns indicate core sequence similarity.
+ltr-1_family-128_s_1.fa.c2g,KEEP,0.88,"Generally good coverage, continuity, and protein domain evidence suggest a functional TE. Some divergence spikes and variable coverage are likely due to sequence variation rather than artifact."
+ltr-1_family-128_s_2.fa.c2g,TRIM,0.78,"Multiple signs of truncation (reduced terminal coverage) & potential chimerism/divergence exist across several inputs. While core structure is visible, fragmentation and sequence variations warrant trimming to retain useful portions."
+ltr-1_family-129.fa.c2g,TRIM,0.80,"Coverage variability & truncation signs suggest potential deletions/truncations across copies. While functional domains are present, inconsistencies imply not a fully intact TE."
+ltr-1_family-131.fa.c2g,TRIM,0.78,"Fragmented alignment, variable coverage, and terminal divergence suggest a partially truncated or rearranged TE. Useful regions exist but overall quality is moderate."
+ltr-1_family-134_s_1.fa.c2g,KEEP,0.90,Generally continuous consensus with well-defined terminals and a strong dotplot indicates functionality despite variable coverage.
+ltr-1_family-134_s_2.fa.c2g,KEEP,0.85,"High coverage, self-identity in dotplot, and LINE-gag protein domains suggest a functional TE. While some divergence is observed, no clear signs of truncation or chimerism are present."
+ltr-1_family-13_s_1.fa.c2g,KEEP,0.88,Strong protein domain signals & defined terminal regions suggest functional TE. Some fragmentation/divergence is present but not indicative of pervasive noise or chimerism.
+ltr-1_family-13_s_2.fa.c2g,KEEP,0.88,Good coverage & protein domains indicate a functional TE. Minor variations/divergence are expected; no strong truncation or chimerism signs.
+ltr-1_family-14.fa.c2g,KEEP,0.85,"Good overall quality with consistent coverage and protein domains (Kirfi-1 DRh, DIVER). Minor terminal divergence likely due to mutation/truncation."
+ltr-1_family-15.fa.c2g,KEEP,0.95,"High coverage, continuous homology, and full terminal signals indicate an intact TE despite some fluctuations/breaks in coverage."
+ltr-1_family-16_s_1.fa.c2g,TRIM,0.75,Evidence of potential truncation at termini and some divergence indicates incomplete or noisy regions. Keeping for useful portions but trimming due to quality concerns.
+ltr-1_family-16_s_2.fa.c2g,KEEP,0.92,"Generally good coverage, continuity, and terminal region integrity suggest a functional TE. Some divergence is expected; protein domain hits support its presence."
+ltr-1_family-17.fa.c2g,KEEP,0.85,"Good overall quality with relatively consistent coverage, continuity, intact terminal regions, and protein domain signals indicate a functional TE. Slight deviations/divergence are noted but do not suggest artifact."
+ltr-1_family-2.fa.c2g,KEEP,0.85,"High coverage in central region & presence of ROO_polLTR/Pao domain indicate a functional TE. Terminal divergence and some truncation signs are present, but overall quality is good."
+rnd-1_family-495.fa.c2g,KEEP,0.90,Generally good coverage and conserved protein domains indicate a functional TE. Minor deviations in dotplot and continuity likely represent local variations rather than significant artifacts.
+rnd-5_family-1690.fa.c2g,KEEP,0.85,Good overall quality with conserved terminal regions and protein domain hits indicate a functional TE despite some coverage fluctuations.
+rnd-5_family-1962.fa.c2g,KEEP,0.88,Generally good coverage & continuity with intact terminal regions and protein domains suggest a functional TE despite some minor variations.
+rnd-5_family-2389.fa.c2g,KEEP,0.88,"High coverage, protein domains, & dotplot similarity indicate a largely intact TE despite some divergence/truncation signs."
+rnd-6_family-113.fa.c2g,TRIM,0.78,"Fragmented coverage and truncation signs suggest incompleteness. Some features are discernible, but overall quality limits definitive assessment."
+rnd-6_family-842_s_1.fa.c2g,KEEP,0.90,Generally good coverage and protein domain hits indicate functional TE elements despite some divergence fluctuations and terminal region variability.

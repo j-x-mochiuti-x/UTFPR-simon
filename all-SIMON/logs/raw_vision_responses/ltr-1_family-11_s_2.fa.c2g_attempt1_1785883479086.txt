@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "no clear truncation or extension",
+  "dotplot": "diagonal line with some off-diagonal noise",
+  "consensus_name_label": "ltr-1_family-11_s_2-LTR/Gypsy",
+  "protein_domains": "LTR/Gypsy, TIR/hAT-Tip100, MAV/Maverick",
+  "protein_hit_family_labels": ["LTR/Gypsy", "TIR/hAT-Tip100", "MAV/Maverick"],
+  "truncation_signs": "no clear truncation signs visible",
+  "chimerism_signs": "consensus labeled LTR/Gypsy but hits include TIR/hAT-Tip100 and MAV/Maverick -> mismatch",
+  "artefacts_and_noise": "some off-diagonal dotplot noise present",
+  "overall_quality": "good",
+  "confidence": 0.8,
+  "signals": ["LTR/Gypsy", "TIR/hAT-Tip100", "MAV/Maverick"],
+  "pages_analyzed": 4,
+  "total_pages": 4
+}
+```

@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "spikes",
+  "continuity": "low",
+  "terminal_regions": "no clear",
+  "dotplot": "diagonal line with noise",
+  "consensus_name_label": "ltr-1_family-124_Unclassified",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": ["LTR/Copia"],
+  "truncation_signs": "uncertain",
+  "chimerism_signs": "no mismatch, consensus labeled Unclassified but all hits are LTR/Copia -> no mismatch",
+  "artefacts_and_noise": "diagonal line with noise",
+  "overall_quality": "low",
+  "confidence": 0.5,
+  "signals": ["LTR/Copia"],
+  "pages_analyzed": 1,
+  "total_pages": 4
+}
+```

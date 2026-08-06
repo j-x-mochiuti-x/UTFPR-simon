@@ -1,0 +1,23 @@
+{
+  "coverage": "50 bp",
+  "continuity": "highly continuous",
+  "terminal_regions": "no clear terminal regions visible",
+  "dotplot": "diagonal line with some off-diagonal noise",
+  "consensus_name_label": "rnd-6_family-842_s_1-LINE/R1",
+  "protein_domains": "LTR/Copia, TIR/P",
+  "protein_hit_family_labels": [
+    "LTR/Copia",
+    "TIR/P"
+  ],
+  "truncation_signs": "no clear truncations visible",
+  "chimerism_signs": "consensus labeled LINE/R1 but hits include LTR/Copia -> mismatch",
+  "artefacts_and_noise": "off-diagonal dotplot noise present",
+  "overall_quality": "good quality",
+  "confidence": 0.9,
+  "signals": [
+    "LTR/Copia",
+    "TIR/P"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

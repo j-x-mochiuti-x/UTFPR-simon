@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "spikes",
+  "continuity": "discontinuous",
+  "terminal_regions": "no clear",
+  "dotplot": "diagonal",
+  "consensus_name_label": "ltr-1_family-25-LTR/Pao",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": ["LTR/Copia"],
+  "truncation_signs": "uncertain",
+  "chimerism_signs": "no mismatch, consensus labeled LTR/Pao but all hits are LTR/Copia -> mismatch",
+  "artefacts_and_noise": "diagonal noise",
+  "overall_quality": "low quality",
+  "confidence": 0.3,
+  "signals": ["LTR/Copia"],
+  "pages_analyzed": 1,
+  "total_pages": 4
+}
+```

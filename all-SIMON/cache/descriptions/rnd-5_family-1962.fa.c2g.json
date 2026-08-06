@@ -1,0 +1,22 @@
+{
+  "coverage": "increasing",
+  "continuity": "high",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal line with noise",
+  "consensus_name_label": "rnd-5_family-1962-LINE/I-Jockey",
+  "protein_domains": "BS_gag LINE/I-Jockey, BS_pol LINE/I-Jockey",
+  "protein_hit_family_labels": [
+    "BS_gag LINE/I-Jockey",
+    "BS_pol LINE/I-Jockey"
+  ],
+  "truncation_signs": "none visible",
+  "chimerism_signs": "all hits and consensus label agree on LINE/I-Jockey -> no mismatch",
+  "artefacts_and_noise": "diagonal line with noise, possible tandem repeat grid",
+  "overall_quality": "good",
+  "confidence": 0.9,
+  "signals": [
+    "protein domains"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

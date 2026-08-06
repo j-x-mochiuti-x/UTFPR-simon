@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "no clear signs of truncation or chimerism in terminal regions",
+  "dotplot": "diagonal line with some off-diagonal noise, suggesting possible tandem repeats but not strong evidence for chimerism",
+  "consensus_name_label": "rnd-1_family-149-LINE/CR1",
+  "protein_domains": "LTR/Copia, TIR/P, HMM_pol, Ele12_pol, DMCR1A_pol, CQ_pol, DEu_pol",
+  "protein_hit_family_labels": ["LTR/Copia", "TIR/P"],
+  "truncation_signs": "no clear signs of truncation in the consensus sequence",
+  "chimerism_signs": "consensus labeled as LINE/CR1 but hits include TIR/P -> mismatch",
+  "artefacts_and_noise": "diagonal line with some off-diagonal noise, suggesting possible tandem repeats or incomplete assembly",
+  "overall_quality": "good quality for analysis of TE consensus and protein hits",
+  "confidence": 0.8,
+  "signals": ["LTR/Copia", "TIR/P"],
+  "pages_analyzed": 4,
+  "total_pages": 4
+}
+```

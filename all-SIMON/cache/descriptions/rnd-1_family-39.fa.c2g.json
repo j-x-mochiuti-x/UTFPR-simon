@@ -1,0 +1,21 @@
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal lines, no off-diagonal noise",
+  "consensus_name_label": "rnd-1_family-39_RC/Helitron",
+  "protein_domains": "LTR/Copia",
+  "protein_hit_family_labels": [
+    "LTR/Copia"
+  ],
+  "truncation_signs": "no visible truncations",
+  "chimerism_signs": "all hits and consensus label agree on LTR/Copia -> no mismatch",
+  "artefacts_and_noise": "none detected",
+  "overall_quality": "high",
+  "confidence": 0.95,
+  "signals": [
+    "LTR/Copia"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

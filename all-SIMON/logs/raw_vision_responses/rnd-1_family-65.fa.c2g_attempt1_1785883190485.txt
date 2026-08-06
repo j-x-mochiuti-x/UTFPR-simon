@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "100%",
+  "continuity": "high",
+  "terminal_regions": "consistent across the sequence",
+  "dotplot": "linear with no off-diagonal noise or tandem repeat grids",
+  "consensus_name_label": "rnd-1_family-65-LINE/I-Jockey",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": ["Gypsy-1_AA LTR/Gypsy", "FW_DM_gag LINE/I-Jockey", "FW_DM_pol LINE/I-Jockey"],
+  "truncation_signs": "no visible truncations",
+  "chimerism_signs": "consensus labeled as LINE/I-Jockey but hits include Gypsy and LINE/I-Jockey -> mismatch",
+  "artefacts_and_noise": "none detected",
+  "overall_quality": "high",
+  "confidence": 0.9,
+  "signals": ["protein domain signals"],
+  "pages_analyzed": 4,
+  "total_pages": 4
+}
+```

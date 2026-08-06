@@ -1,0 +1,22 @@
+{
+  "coverage": "30-40 bp",
+  "continuity": "highly continuous",
+  "terminal_regions": "no visible truncation or chimerism signs",
+  "dotplot": "diagonal line with some off-diagonal noise",
+  "consensus_name_label": "rnd-5_family-2391_s_1-TIR/CMC_Transib",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": [
+    "TIR/CMC",
+    "Transib"
+  ],
+  "truncation_signs": "no visible truncation signs",
+  "chimerism_signs": "consensus labeled TIR/CMC but all hits are Transib -> mismatch",
+  "artefacts_and_noise": "off-diagonal dotplot noise present",
+  "overall_quality": "good quality",
+  "confidence": 0.8,
+  "signals": [
+    "protein domain signals"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

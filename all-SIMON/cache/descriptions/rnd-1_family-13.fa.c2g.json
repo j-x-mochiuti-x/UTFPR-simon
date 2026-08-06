@@ -1,0 +1,21 @@
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal with some off-diagonal noise",
+  "consensus_name_label": "rnd-1_family-13-LINE/I",
+  "protein_domains": "LTR/Copia",
+  "protein_hit_family_labels": [
+    "LTR/Copia"
+  ],
+  "truncation_signs": "no visible truncations",
+  "chimerism_signs": "all hits and consensus label agree on LTR/Copia -> no mismatch",
+  "artefacts_and_noise": "some off-diagonal dotplot noise present",
+  "overall_quality": "good",
+  "confidence": 0.9,
+  "signals": [
+    "LTR/Copia"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

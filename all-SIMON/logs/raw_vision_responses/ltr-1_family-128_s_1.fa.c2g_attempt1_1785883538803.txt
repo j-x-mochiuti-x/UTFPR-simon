@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "10-18 bp",
+  "continuity": "highly continuous",
+  "terminal_regions": "no clear terminal regions visible",
+  "dotplot": "diagonal line with some off-diagonal noise",
+  "consensus_name_label": "ltr-1_family-128_s_1-LTR/Pao",
+  "protein_domains": "uncertain",
+  "protein_hit_family_labels": ["LTR/Pao"],
+  "truncation_signs": "no clear truncations visible",
+  "chimerism_signs": "all hits and consensus label agree on LTR/Pao -> no mismatch",
+  "artefacts_and_noise": "some off-diagonal dotplot noise present",
+  "overall_quality": "good quality",
+  "confidence": 0.9,
+  "signals": ["LTR/Pao"],
+  "pages_analyzed": 1,
+  "total_pages": 4
+}
+```

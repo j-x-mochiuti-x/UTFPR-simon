@@ -1,0 +1,24 @@
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "consistent",
+  "dotplot": "diagonal",
+  "consensus_name_label": "rnd-1_family-49-LTR/Gypsy",
+  "protein_domains": "LTR/Gypsy",
+  "protein_hit_family_labels": [
+    "Invader2 LTR/Gypsy",
+    "Gypsy-15_DEL_gag LTR/Gypsy",
+    "DM176_pol LTR/Gypsy",
+    "DM176_env LTR/Gypsy"
+  ],
+  "truncation_signs": "none",
+  "chimerism_signs": "consensus labeled LTR/Gypsy but hits include Invader2 and Gypsy-15_DEL_gag -> mismatch",
+  "artefacts_and_noise": "no significant noise or artefacts observed",
+  "overall_quality": "high",
+  "confidence": 0.9,
+  "signals": [
+    "LTR/Gypsy"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

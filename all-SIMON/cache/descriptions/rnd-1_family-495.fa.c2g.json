@@ -1,0 +1,27 @@
+{
+  "coverage": "high",
+  "continuity": "good",
+  "terminal_regions": "no clear signs of truncation or chimerism in terminal regions visible",
+  "dotplot": "diagonal line with some off-diagonal noise, suggesting possible tandem repeats or incomplete coverage",
+  "consensus_name_label": "rnd-1_family-495-LINE/R1-LOA",
+  "protein_domains": "LTR/Gypsy, TIR/Academ-1, LTR/Copia, LINE/R1-LOA, LINE/L2, LINE/I",
+  "protein_hit_family_labels": [
+    "LTR/Gypsy",
+    "TIR/Academ-1",
+    "LTR/Copia",
+    "LINE/R1-LOA",
+    "LINE/L2",
+    "LINE/I"
+  ],
+  "truncation_signs": "no clear signs of truncation visible in the consensus structure and protein hits",
+  "chimerism_signs": "protein_hit_family_labels contain more than one distinct family (LTR/Gypsy, TIR/Academ-1), but all hits are LTR/Gypsy -> no mismatch with consensus label",
+  "artefacts_and_noise": "diagonal line with some off-diagonal noise suggests possible tandem repeats or incomplete coverage",
+  "overall_quality": "good quality data for analysis",
+  "confidence": 0.9,
+  "signals": [
+    "LTR/Gypsy",
+    "TIR/Academ-1"
+  ],
+  "pages_analyzed": 1,
+  "total_pages": 1
+}

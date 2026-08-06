@@ -1,0 +1,19 @@
+```json
+{
+  "coverage": "variable",
+  "continuity": "intermittent",
+  "terminal_regions": "uncertain",
+  "dotplot": "diagonal lines, no off-diagonal noise",
+  "consensus_name_label": "rnd-6_family-113-LTR/Gypsy",
+  "protein_domains": "LTR/Copia",
+  "protein_hit_family_labels": ["LTR/Copia"],
+  "truncation_signs": "no clear truncations detected",
+  "chimerism_signs": "all hits and consensus label agree on LTR/Gypsy -> no mismatch",
+  "artefacts_and_noise": "none visible",
+  "overall_quality": "moderate",
+  "confidence": 0.7,
+  "signals": ["LTR/Copia"],
+  "pages_analyzed": 1,
+  "total_pages": 4
+}
+```
