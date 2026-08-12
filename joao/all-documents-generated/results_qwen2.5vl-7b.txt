@@ -1,0 +1,35 @@
+======================================================================
+EVALUATION — model: results_qwen2.5vl-7b
+Items evaluated: 49
+======================================================================
+
+ctual distribution (template):
+gold_label
+KEEP      25
+REMOVE    12
+TRIM      12
+
+Confusion matrix (rows=actual, columns=predicted):
+             pred_KEEP  pred_REMOVE  pred_TRIM
+real_KEEP           18            7          0
+real_REMOVE         10            2          0
+real_TRIM            7            5          0
+
+Report by class (precision / recall / f1-score / support):
+              precision    recall  f1-score   support
+
+        KEEP       0.51      0.72      0.60        25
+      REMOVE       0.14      0.17      0.15        12
+        TRIM       0.00      0.00      0.00        12
+
+    accuracy                           0.41        49
+   macro avg       0.22      0.30      0.25        49
+weighted avg       0.30      0.41      0.34        49
+
+Summary:
+  F1 macro:        0.251
+  F1 weighted:      0.344
+  Precision macro: 0.219
+  Recall macro:    0.296
+  accuracy:        0.408
+======================================================================

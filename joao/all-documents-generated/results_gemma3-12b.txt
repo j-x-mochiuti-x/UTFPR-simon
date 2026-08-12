@@ -1,0 +1,35 @@
+======================================================================
+AEVALUATION — model: results_gemma3:12b
+Items evaluated: 49
+======================================================================
+
+Actual distribution (template):
+gold_label
+KEEP      25
+REMOVE    12
+TRIM      12
+
+Confusion matrix (rows=actual, columns=predicted):
+             pred_KEEP  pred_REMOVE  pred_TRIM
+real_KEEP           15            4          6
+real_REMOVE          1            7          4
+real_TRIM            5            6          1
+
+RReport by class (precision / recall / f1-score / support):
+              precision    recall  f1-score   support
+
+        KEEP       0.71      0.60      0.65        25
+      REMOVE       0.41      0.58      0.48        12
+        TRIM       0.09      0.08      0.09        12
+
+    accuracy                           0.47        49
+   macro avg       0.41      0.42      0.41        49
+weighted avg       0.49      0.47      0.47        49
+
+Summary:
+  F1 macro:        0.407
+  F1 weighted:      0.472
+  Precision macro: 0.406
+  Recall macro:    0.422
+  accuracy:        0.469
+======================================================================
